@@ -1,0 +1,4 @@
+window.ENV = {
+  SUPABASE_URL: "https://YOUR_PROJECT.supabase.co",
+  SUPABASE_KEY: "YOUR_SUPABASE_PUBLISHABLE_KEY"
+};

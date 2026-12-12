@@ -1,0 +1,11 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+config.js
+node_modules/
+dist/
+coverage/
+*.log
+produtos_rows.sql
+produtos_rows.csv
