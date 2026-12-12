@@ -1,6 +1,6 @@
 # Gestão de Produtos
 
-**Classificação:** sistema interno · **Visibilidade recomendada:** privada · **Branch principal:** `main`
+**Classificação:** sistema interno · **Visibilidade:** pública · **Branch principal:** `main`
 
 ## Visão geral
 
