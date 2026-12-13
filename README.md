@@ -1,47 +1,42 @@
-# Gestão de Produtos
+# Product Information Management
 
-**Demonstração:** Frontend de portfólio; requer configuração própria do serviço de dados para as funções integradas.
+[Português (Brasil)](README.pt-BR.md) · [Automated checks](https://github.com/pedrodenadai29/detalhes-dos-produtos/actions) · [Visual portfolio](https://github.com/pedrodenadai29/pedrodenadai29/blob/main/docs/portfolio-previews.md)
 
-**Validações:** [GitHub Actions](https://github.com/pedrodenadai29/detalhes-dos-produtos/actions)
+## Overview
 
-## Visão geral
+Web application for managing product information and tracking portfolio revisions, with category-based browsing, technical attachments and completion indicators. The public repository is a frontend demonstration; integrated features require a separately authorized data service.
 
-Aplicação web para centralizar o cadastro e o acompanhamento das revisões do portfólio de produtos, com consulta por categoria, anexos técnicos e indicadores de conclusão.
+## Features
 
-## Funcionalidades
+- Product registration and lookup by category.
+- Independent registration, first-review and second-review progress tracking.
+- Filters, search, notes, technical attachments and charts.
+- Supabase synchronization with a local browser cache.
 
-- Cadastro e consulta de produtos por categoria.
-- Acompanhamento independente das etapas de cadastro, primeira revisão e segunda revisão.
-- Indicadores de quantidade e percentual concluído por etapa e no consolidado.
-- Filtros, pesquisa, anexos técnicos, notas e gráficos.
-- Sincronização com Supabase e cache local para continuidade quando a sincronização falha.
+## Visual demonstration
 
-## Tecnologias e arquitetura
+The frontend requires a separate, authorized data-service configuration for integrated features. No verified standalone application screenshot is included.
 
-HTML5, CSS3 e JavaScript; Supabase JS e PostgreSQL para autenticação, consulta e atualização; armazenamento local do navegador para cache e estado de revisão; bibliotecas de interface e gráficos carregadas pelo HTML.
+## Technology stack
 
-## Configuração e execução
+HTML, CSS, JavaScript, Supabase JS, PostgreSQL and browser local storage.
 
-Copie `config.example.js` para `config.js`, preencha URL e chave pública/publishable do projeto Supabase autorizado e configure RLS e permissões. Nunca utilize `service_role` no frontend. Para servir o frontend localmente, utilize Python 3 instalado e execute na raiz do projeto:
+## Installation and usage
+
+Copy `config.example.js` to `config.js` and configure only an authorized Supabase project URL and public/publishable key. Review RLS and attachment permissions. Serve the frontend locally with Python 3:
 
 ```bash
 python -m http.server 8000
 ```
 
-Acesse `http://localhost:8000`.
+Open `http://localhost:8000`.
 
-## Dados, segurança e privacidade
+## Data, security and limitations
 
-Os arquivos `produtos_rows.sql` e `produtos_rows.csv` da origem são exportações de dados e não foram incluídos. O repositório contém código e configuração-modelo, não uma cópia da base operacional. A chave pública do Supabase não substitui RLS; valide políticas de leitura/escrita e permissões de anexos no banco.
+The public repository does not include the operational database exports. Never publish local configuration or use a service-role key in a browser. A public key does not replace RLS or server-side authorization. A frontend preview does not validate the integrated environment.
 
-## Testes e documentação
+## Project documentation
 
-Consulte `PROJECT_CONTEXT.md` e `CHANGELOG.md`.
+[Project context](PROJECT_CONTEXT.md) · [Changelog](CHANGELOG.md) · [Security](SECURITY.md)
 
-## Estrutura principal
-
-- `index.html`: interface, modais, abas e bibliotecas.
-- `style.css`: layout e temas.
-- `script.js`: sincronização, cache, cadastros, revisões, anexos, notas e indicadores.
-- `config.example.js`: modelo de configuração.
-- `procedimento_especifico.png`: recurso visual de apoio.
+The original Portuguese documentation is preserved in [README.pt-BR.md](README.pt-BR.md), including additional configuration details and limitations.
