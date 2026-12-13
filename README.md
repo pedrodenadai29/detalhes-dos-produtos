@@ -1,6 +1,8 @@
 # Gestão de Produtos
 
-**Classificação:** sistema interno
+**Demonstração:** Frontend de portfólio; requer configuração própria do serviço de dados para as funções integradas.
+
+**Validações:** [GitHub Actions](https://github.com/pedrodenadai29/detalhes-dos-produtos/actions)
 
 ## Visão geral
 
