@@ -1,6 +1,6 @@
 # Product Information Management
 
-[Português (Brasil)](README.pt-BR.md) · [Automated checks](https://github.com/pedrodenadai29/detalhes-dos-produtos/actions) · [Visual portfolio](https://github.com/pedrodenadai29/pedrodenadai29/blob/main/docs/portfolio-previews.md)
+[Português (Brasil)](README.pt-BR.md) · [Automated checks](https://github.com/pedrodenadai29/product-information-management/actions) · [Visual portfolio](https://github.com/pedrodenadai29/pedrodenadai29/blob/main/docs/portfolio-previews.md)
 
 ## Overview
 
