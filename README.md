@@ -1,6 +1,6 @@
 # Gestão de Produtos
 
-**Classificação:** sistema interno · **Visibilidade:** pública · **Branch principal:** `main`
+**Classificação:** sistema interno
 
 ## Visão geral
 
@@ -20,7 +20,7 @@ HTML5, CSS3 e JavaScript; Supabase JS e PostgreSQL para autenticação, consulta
 
 ## Configuração e execução
 
-Copie `config.example.js` para `config.js`, preencha URL e chave pública/publishable do projeto Supabase autorizado e configure RLS e permissões. Nunca utilize `service_role` no frontend. Inicie um servidor HTTP local:
+Copie `config.example.js` para `config.js`, preencha URL e chave pública/publishable do projeto Supabase autorizado e configure RLS e permissões. Nunca utilize `service_role` no frontend. Para servir o frontend localmente, utilize Python 3 instalado e execute na raiz do projeto:
 
 ```bash
 python -m http.server 8000
