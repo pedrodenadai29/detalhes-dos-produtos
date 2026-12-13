@@ -39,3 +39,7 @@ Os indicadores são calculados por etapa e no consolidado. O código sincroniza 
 - O frontend deve utilizar somente chave pública/publishable; nunca inserir `service_role`.
 - A segurança efetiva depende das políticas RLS e das permissões de Storage configuradas no Supabase.
 - Exportações de dados operacionais foram omitidas do repositório; utilizar dados de teste anonimizados para desenvolvimento.
+
+## Revisão pública de 2026-12-13
+
+A versão atual usa exemplos sintéticos e configuração local nos pontos alterados; relatórios operacionais removidos quando indicado em PUBLICATION_REVIEW.md. SECURITY.md descreve o canal de relato. Os commits antigos não foram reescritos.
